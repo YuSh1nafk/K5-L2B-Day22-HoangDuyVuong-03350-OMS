@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,N/A,"Chưa nhận gói class-b-student nên chưa có bản gán d22_wb01-wb20 để kiểm. Calibration d22_c01 và d22_c04 xác nhận quy ước gán cả trẻ trong ghế trẻ.",Hoang Duy Vuong
+2,Mọi child_seat kể cả ghế trống đã có box?,N/A,"Chưa có bản gán ảnh bài làm. Calibration d22_c03: ghế sơ sinh trống vẫn gán child_seat S3.",Hoang Duy Vuong
+3,Seat đúng seat map và trùng ghế có lý do?,N/A,"Chưa có bản gán ảnh bài làm. Seat map zoe_rear_v1: chỉ S3/S4/S5; công cụ src/double_pass_diff.py bắt được seat S1 sai trên checkpoint demo d22_d01.",Hoang Duy Vuong
+4,Age có căn cứ và ca nghi trẻ đã can_review?,N/A,"Chưa có bản gán ảnh bài làm. Quy ước: trẻ trên ghế trẻ/ghế sơ sinh = child + can_review=true (calibration d22_c01 và d22_c04).",Hoang Duy Vuong
+5,Belt khớp bằng chứng nhìn thấy?,N/A,"Chưa có bản gán ảnh bài làm. Quy ước: chỉ fastened khi thấy dây chéo vai-hông; ảnh tối như d22_c02 để unknown; dây treo ở cột không phải bằng chứng.",Hoang Duy Vuong
+6,Item đủ cỡ và không phải bộ phận xe?,N/A,"Chưa có bản gán ảnh bài làm. Calibration d22_c01 và d22_c03: khóa cài trên bệ ghế là bộ phận xe, không gán item.",Hoang Duy Vuong
+7,Box ôm phần nhìn thấy và occluded đúng?,N/A,"Chưa có bản gán ảnh bài làm. Ảnh tối như d22_c04 cần tăng brightness trong CVAT trước khi chốt cạnh box.",Hoang Duy Vuong
+8,Đã lưu và export XML đủ thuộc tính?,N/A,"Chưa có export: exports/before và exports/after còn trống vì thiếu gói ảnh class-b-student.",Hoang Duy Vuong
