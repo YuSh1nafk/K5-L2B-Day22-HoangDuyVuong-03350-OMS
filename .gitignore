@@ -13,3 +13,4 @@ work/
 reports/
 *.zip
 .DS_Store
+.claude

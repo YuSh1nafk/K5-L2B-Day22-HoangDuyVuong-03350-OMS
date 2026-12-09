@@ -1,6 +1,6 @@
 # Báo cáo cá nhân Day 22 OMS
 
-Hoang Duy Vuong — MSSV 2A202603350 — L2B, ca chiều (`class-b`). Làm cá nhân, có dùng AI (Claude Code) theo cho phép của Lab Coach; mọi nhận định trên ảnh do tôi kiểm lại.
+Hoang Duy Vuong — MSSV 2A202603350 — L2B, ca chiều (`class-b`). Làm cá nhân, có dùng AI (Claude Code) ; mọi nhận định trên ảnh do tôi kiểm lại.
 
 ## Phần việc phụ trách
 
